@@ -63,7 +63,6 @@
     "dev": "tsdown --watch",
     "build": "tsdown",
     "test": "vitest run",
-    "test:cjs": "pnpm run build && node --test test/commonjs.test.cjs",
     "typecheck": "tsc --noEmit",
     "check": "biome check",
     "check:fix": "biome check --write"
